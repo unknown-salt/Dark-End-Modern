@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/end_stone",
+  "textures": {
+    "all": "dark_end_modern:block/dark_end_stone"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/birch_planks",
+  "textures": {
+    "all": "dark_end_modern:block/dark_birch_slab"
+  }
+}

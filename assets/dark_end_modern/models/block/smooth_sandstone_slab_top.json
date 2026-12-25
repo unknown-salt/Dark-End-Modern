@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/smooth_sandstone_slab_top",
+  "textures": {
+    "bottom": "dark_end_modern:block/dark_sandstone_top",
+    "side": "dark_end_modern:block/dark_sandstone_top",
+    "top": "dark_end_modern:block/dark_sandstone_top"
+  }
+}

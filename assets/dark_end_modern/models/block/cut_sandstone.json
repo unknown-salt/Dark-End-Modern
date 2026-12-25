@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cut_sandstone",
+  "textures": {
+    "end": "dark_end_modern:block/dark_cut_sandstone",
+    "side": "dark_end_modern:block/dark_cut_sandstone"
+  }
+}

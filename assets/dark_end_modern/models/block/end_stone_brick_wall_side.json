@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/end_stone_brick_wall_side",
+  "textures": {
+    "wall": "dark_end_modern:block/dark_end_stone_bricks"
+  }
+}

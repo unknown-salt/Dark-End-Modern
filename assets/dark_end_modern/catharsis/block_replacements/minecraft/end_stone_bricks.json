@@ -1,0 +1,13 @@
+{
+  "type": "per_area",
+  "entries": {
+    "dark_end_modern:end_island": {
+      "type": "redirect",
+      "virtual_state": "dark_end_modern:end_stone_bricks"
+    },
+    "dark_end_modern:end_fragment": {
+      "type": "redirect",
+      "virtual_state": "dark_end_modern:end_stone_bricks"
+    }
+  }
+}

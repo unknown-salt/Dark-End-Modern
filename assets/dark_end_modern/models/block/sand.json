@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/sand",
+  "textures": {
+    "all": "dark_end_modern:block/dark_sand"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "simple",
+  "box": {
+    "min": [
+      -389,
+      97,
+      -274
+    ],
+    "max": [
+      -369,
+      118,
+      -250
+    ]
+  },
+  "islands": [
+    "combat_3",
+    "combat_1",
+    "crimson_isle",
+    "foraging_1",
+    "foraging_2",
+    "foraging_3",
+    "hub",
+    "mining_1",
+    "mining_2",
+    "farming_1"
+  ]
+}

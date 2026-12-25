@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/end_portal_frame",
+  "textures": {
+    "bottom": "dark_end_modern:block/dark_end_stone",
+    "particle": "dark_end_modern:block/dark_end_portal_frame_side",
+    "top": "dark_end_modern:block/dark_end_portal_frame_top",
+    "side": "dark_end_modern:block/dark_end_portal_frame_side"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/mushroom_block_inside",
+  "textures": {
+    "texture": "dark_end_modern:block/dark_mushroom_block_inside"
+  }
+}

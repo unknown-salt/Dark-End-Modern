@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/sandstone_wall_post",
+  "textures": {
+    "wall": "dark_end_modern:block/dark_sandstone_normal"
+  }
+}

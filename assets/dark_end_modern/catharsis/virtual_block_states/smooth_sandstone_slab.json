@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dark_end_modern:block/smooth_sandstone_slab"
+    },
+    "type=double": {
+      "model": "dark_end_modern:block/smooth_sandstone"
+    },
+    "type=top": {
+      "model": "dark_end_modern:block/smooth_sandstone_slab_top"
+    }
+  }
+}

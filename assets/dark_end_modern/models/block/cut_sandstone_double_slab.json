@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cut_sandstone",
+  "textures": {
+    "end": "dark_end_modern:block/dark_sandstone_top"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "dark_end_modern:block/sand"
+      },
+      {
+        "model": "dark_end_modern:block/sand",
+        "y": 90
+      },
+      {
+        "model": "dark_end_modern:block/sand",
+        "y": 180
+      },
+      {
+        "model": "dark_end_modern:block/sand",
+        "y": 270
+      }
+    ]
+  }
+}
