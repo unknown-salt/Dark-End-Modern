@@ -1,9 +1,7 @@
 {
   "pack": {
-    "pack_format": 18,
-    "min_format": 18,
-    "max_format": 97,
-    "supported_formats": [18, 64],
+		"min_format": 84,
+		"max_format": 999,
     "description": "§7author: glasscrab \n§8update: FanerXp"
   }
 }
